@@ -219,7 +219,7 @@ jobs:
           git apply ./patches/* --allow-empty -v --whitespace=fix
           fi
           /bin/bash -c "$(curl -fsSL \
-          https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh)i \
+          https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh)" \
           2hlollipop \
           basal_lock \
           negative_insulin \
